@@ -2,6 +2,10 @@
 
 Two deep-learning tasks on cranium ultrasound images, aimed at making biometric measurements consistent and less dependent on manual annotation.
 
+**Walk-through:** a short captioned tour of this case study ([full video](assets/walkthrough.mp4)).
+
+![Walk-through](assets/walkthrough.gif)
+
 | Task | Goal | Model |
 |---|---|---|
 | **A. Landmark detection** | Locate the biometry points on each image | CNN regressor (PyTorch), 224×224 grayscale input |
